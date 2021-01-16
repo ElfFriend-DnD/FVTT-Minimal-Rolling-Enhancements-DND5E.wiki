@@ -5,11 +5,11 @@
 ### Automatic rolling configuration
 
 - **Automatically Roll Item Checks:** When enabled, rolling an item from a character sheet or macro will display the core item card and roll the associated attack or tool check at the same time. The roll result of the attack/check will be show in-line within the item card.
-  - Individual items can override this setting in the item's details (see Weapon Configuration).
+  - Individual items can override this setting in the item's details (see [Item Configuration](#item-configuration)).
   - *The default for this setting is disabled*.
 
 - **Automatically Roll Item Damage:** When enabled, rolling an item from a character sheet or macro will also roll the item damage. The damage results are displayed as a separate chat message from the original item card. The auto-rolled damage will always use the first formula group (see [Formula Groups](#formula-groups)).
-  - Individual items can override this setting in the item's details (see [Weapon Configuration](#weapon-configuration)).
+  - Individual items can override this setting in the item's details (see [Item Configuration](#item-configuration)).
   - *The default for this setting is disabled*.
 
 ### Modifier configuration
