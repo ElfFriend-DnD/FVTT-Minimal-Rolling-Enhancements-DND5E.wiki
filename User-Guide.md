@@ -68,7 +68,7 @@ The auto roll toggles for "Action Type" and "Damage/Healing Formula" have three 
 
 ### Formula Groups
 
-Formula groups are a way of splitting the damage/healing formulas into groups, which can be rolled independently of one another. Common usage examples of this feature include versatile weapons, which use two distinct damage formulae depending on how the item is wielded, or a cantrip like *Toll the Dead*, which uses a different damage formula depending on whether the target is wounded or not.
+Formula groups are a way of splitting the damage/healing formulas into groups, which can be rolled independently of one another. Common usage examples of this feature include versatile weapons, which use two distinct damage formulae depending on how the item is wielded, a cantrip like *Toll the Dead*, which uses a different damage formula depending on whether the target is wounded or not, or a Mace of Disruption, which applies extra damage to certain creature types.
 
 Each formula group on an item appears as a button on the item's card in chat (as can be seen in the example above).
 
