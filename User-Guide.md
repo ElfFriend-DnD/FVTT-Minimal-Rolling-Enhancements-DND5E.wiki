@@ -1,8 +1,23 @@
+Table of Contents:
+
+- [Module Configuration](#module-configuration)
+  - [Automatic Rolling Configuration](#automatic-rolling-configuration)
+  - [Modifier Configuration](#modifier-configuration)
+- [Item Rolls](#item-rolls)
+  - [Attacks and Tool Checks](#attacks-and-tool-checks)
+  - [Damage and Healing Rolls](#damage-and-healing-rolls)
+- [Item Configuration](#item-configuration)
+  - [Auto Roll Toggles](#auto-roll-toggles)
+  - [Formula Groups](#formula-groups)
+  - [Formula Group Configuration](#formula-group-configuration)
+
+***
+
 ## Module Configuration
 
 ![The module configuration screen for MRE](https://f002.backblazeb2.com/file/cws-images/FVTT-MRE/module-configuration.webp)
 
-### Automatic rolling configuration
+### Automatic Rolling Configuration
 
 - **Automatically Roll Item Checks:** When enabled, rolling an item from a character sheet or macro will display the core item card and roll the associated attack or tool check at the same time. The roll result of the attack/check will be show in-line within the item card.
   - Individual items can override this setting in the item's details (see [Item Configuration](#item-configuration)).
@@ -37,7 +52,7 @@ When "Automatically Roll Item Checks" is enabled or the item is configured to ov
 
 The example above depicts an item card with "Automatically Roll Item Checks" **enabled**.
 
-### Damage/Healing Rolls
+### Damage and Healing Rolls
 
 MRE alters the item card posted in chat to use the formula groups feature rather than the core standard/versatile system. You can see an example of this at the bottom of the item card in the example above.
 
