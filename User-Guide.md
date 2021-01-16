@@ -77,7 +77,7 @@ The auto roll toggles for "Action Type" and "Damage/Healing Formula" have three 
 - *OFF* indicates that the associated roll will never automatically roll when the item is activated, even if the global setting for auto rolls is on.
   - This state is indicated with an ✖️ (X) icon.
 - *DEFAULT* indicates that activating this item will use the global world setting to determine whether to automatically roll the associated.
-  - This state is indicated with a ➖ (horizontal line) icon.
+  - This state is indicated with a empty circle icon.
 
 ### Formula Groups
 
