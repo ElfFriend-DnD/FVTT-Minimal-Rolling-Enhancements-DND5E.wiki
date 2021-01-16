@@ -76,7 +76,7 @@ The MRE formula group feature replaces the core D&D5e Versatile field. A weapon'
 
 ### Formula Group Configuration
 
-![Configuration of formula groups](https://f002.backblazeb2.com/file/cws-images/FVTT-MRE/damage-group-configuration.webp)
+![Configuration of formula groups](https://f002.backblazeb2.com/file/cws-images/FVTT-MRE/formula-group-configuration.webp)
 
 Clicking on the "Formula Group Configuration" button shown in [Item Configuration](#item-configuration) will open a dialog where you can configure the formula groups on the item.
 
