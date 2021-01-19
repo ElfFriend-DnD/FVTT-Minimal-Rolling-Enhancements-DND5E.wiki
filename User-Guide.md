@@ -35,7 +35,7 @@ Global default settings have the following options: *"Alt/Option"*, *"Control/Co
 
 - **Show Roll Dialog Modifier:** when this modifier key is held while rolling a check, the roll dialog will be shown prior to rolling the check.
   - *The default for this setting is "Shift"*.
-- **Advantage Modifier:** when this modifier key is held while rolling a check, the check will be rolled with advantage.
+- **Advantage/Critical Modifier:** when this modifier key is held while rolling a check, the check will be rolled with advantage. When this modifier key is held while rolling damage, the damage will be rolled as a critical.
   - *The default for this setting is "Alt/Option"*.
 - **Disadvantage Modifier:** when this modifier key is held while rolling a check, the check will be rolled with disadvantage.
   - *The default for this setting is "Control/Command"*.
