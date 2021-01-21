@@ -58,6 +58,8 @@ MRE alters the item card posted in chat to use the formula groups feature rather
 
 MRE damage cards are different compared to a core damage card. Rather than lumping all of the damage formulae of an item into a single roll, MRE keeps the damage formulae as distinct rolls and shows them all sequentially in the same card. MRE also labels each damage result with the damage type.
 
+You can right-click on individual damage results within a damage card to selectively apply damage via the context menu. Right clicking on an empty space in the card will allow you to apply the total damage of all rolls in the card.
+
 The bottom section of the example above shows what an MRE damage card looks like when a formula group has multiple formulae with distinct damage types.
 
 ## Item Configuration
