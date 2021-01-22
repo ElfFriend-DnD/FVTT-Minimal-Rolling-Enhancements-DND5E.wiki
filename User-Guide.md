@@ -2,6 +2,7 @@ Table of Contents:
 
 - [Module Configuration](#module-configuration)
   - [Automatic Rolling Configuration](#automatic-rolling-configuration)
+  - [Damage Card Configuration](#damage-card-configuration)
   - [Modifier Configuration](#modifier-configuration)
 - [Item Rolls](#item-rolls)
   - [Attacks and Tool Checks](#attacks-and-tool-checks)
