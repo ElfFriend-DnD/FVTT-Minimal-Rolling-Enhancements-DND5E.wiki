@@ -27,6 +27,11 @@ Table of Contents:
   - Individual items can override this setting in the item's details (see [Item Configuration](#item-configuration)).
   - *The default for this setting is disabled*.
 
+### Damage Card Configuration
+
+- **Show Total Damage:** When enabled, MRE will append the total damage of a combined damage at the bottom of the card. This will only happen for situations where the rolled formula group has more than one formula in it.
+  - *The default for this setting is disabled*.
+
 ### Modifier configuration
 
 MRE allows you to configure which modifier keys are used to roll a check with advantage or disadvantage, or show the core roll dialog prior to the roll (where you can add a situational bonus, change the roll mode, and etc.). These configuration options come in two flavors: a global default setting, and a local override.
