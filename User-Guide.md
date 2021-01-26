@@ -39,11 +39,11 @@ MRE allows you to configure which modifier keys are used to roll a check with ad
 
 Global default settings have the following options: *"Alt/Option"*, *"Control/Command"*, and *"Shift"*. The local overrides have *"Use World Default"* as an option in addition to the options available for global default settings.
 
-- **Show Roll Dialog Modifier:** when this modifier key is held while rolling a check, the roll dialog will be shown prior to rolling the check.
+- **Roll Dialog Modifier Key:** when this modifier key is held while rolling a check, the roll dialog will be shown prior to rolling the check.
   - *The default for this setting is "Shift"*.
-- **Advantage/Critical Modifier:** when this modifier key is held while rolling a check, the check will be rolled with advantage. When this modifier key is held while rolling damage, the damage will be rolled as a critical.
+- **ADV/Crit Modifier Key:** when this modifier key is held while rolling a check, the check will be rolled with advantage. When this modifier key is held while rolling damage, the damage will be rolled as a critical.
   - *The default for this setting is "Alt/Option"*.
-- **Disadvantage Modifier:** when this modifier key is held while rolling a check, the check will be rolled with disadvantage.
+- **DISADV Modifier Key:** when this modifier key is held while rolling a check, the check will be rolled with disadvantage.
   - *The default for this setting is "Control/Command"*.
 
 ## Item Rolls
