@@ -35,6 +35,8 @@ Table of Contents:
 
 ### Modifier configuration
 
+By default, MRE will skip the roll dialog that shows up for 5e rolls. However, there is a configuration setting to toggle back to the default dnd5e behavior: **Default Roll Dialog Behavior**. When set to "Show", MRE will mimic the default behavior of the core dnd5e roll dialog. When set to "Skip" (the default for this setting), MRE will skip the dialog unless the **Roll Dialog Modifier Key** defined below is held. This option has a global default value set by the GM, but it can be overridden locally by players if they wish.
+
 MRE allows you to configure which modifier keys are used to roll a check with advantage or disadvantage, or show the core roll dialog prior to the roll (where you can add a situational bonus, change the roll mode, and etc.). These configuration options come in two flavors: a global default setting, and a local override.
 
 Global default settings have the following options: *"Alt/Option"*, *"Control/Command"*, and *"Shift"*. The local overrides have *"Use World Default"* as an option in addition to the options available for global default settings.
