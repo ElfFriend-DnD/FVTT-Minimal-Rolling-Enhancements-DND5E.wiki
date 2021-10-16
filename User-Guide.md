@@ -3,7 +3,7 @@ Table of Contents:
 - [Module Configuration](#module-configuration)
   - [Automatic Rolling Configuration](#automatic-rolling-configuration)
   - [Damage Card Configuration](#damage-card-configuration)
-  - [Modifier Configuration](#modifier-configuration)
+  - [Modifier configuration](#modifier-configuration)
 - [Item Rolls](#item-rolls)
   - [Attacks and Tool Checks](#attacks-and-tool-checks)
   - [Damage and Healing Rolls](#damage-and-healing-rolls)
@@ -50,15 +50,13 @@ Global default settings have the following options: *"Alt/Option"*, *"Control/Co
 
 ## Item Rolls
 
-![An item card and damage roll, featuring an auto-rolled in-card attack roll](https://f002.backblazeb2.com/file/cws-images/FVTT-MRE/flame-tongue.webp)
+![An item card and damage roll, featuring an auto-rolled attack roll](https://user-images.githubusercontent.com/7644614/137599874-f14bd771-be81-4442-8401-24fdb5c9918b.png)
 
 ### Attacks and Tool Checks
 
 By default, attacks and tool checks work basically like in the core D&D5e workflow. Clicking on the item will generate an item card in chat that has buttons to roll the appropriate rolls for the item (attack rolls, damage rolls, saving throws, tool checks, etc.).
 
-When "Automatically Roll Item Checks" is enabled or the item is configured to override the global setting, MRE will automatically roll the attack roll or tool check associated with the item, and embed the results of that roll in the item card. When this is the case, the item card *won't* display the button to perform that roll.
-
-The example above depicts an item card with "Automatically Roll Item Checks" **enabled**.
+When "Automatically Roll Item Checks" is enabled or the item is configured to override the global setting, MRE will automatically trigger the attack roll or tool check flow associated with the item.
 
 ### Damage and Healing Rolls
 
